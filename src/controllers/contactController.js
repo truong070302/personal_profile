@@ -1,0 +1,1 @@
+import Contact from '../models/Contact.js';export async function createContact(req,res){const doc=await Contact.create(req.body);res.status(201).json({message:'Created',id:doc._id})}

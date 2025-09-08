@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const s=new mongoose.Schema({title:{type:String,required:true},description:String,techStack:String,imageUrl:String,repoUrl:String,demoUrl:String},{timestamps:true});export default mongoose.model('Project',s);

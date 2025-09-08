@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const s=new mongoose.Schema({name:{type:String,required:true,trim:true},level:{type:String,enum:['Beginner','Intermediate','Advanced','Expert'],default:'Advanced'}},{timestamps:true});export default mongoose.model('Skill',s);

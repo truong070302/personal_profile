@@ -1,0 +1,1 @@
+import dotenv from 'dotenv';dotenv.config();import app,{boot} from './app.js';const PORT=process.env.PORT||4000;boot().then(()=>{app.listen(PORT,()=>console.log(`Server http://localhost:${PORT}`))}).catch(e=>{console.error(e);process.exit(1)});

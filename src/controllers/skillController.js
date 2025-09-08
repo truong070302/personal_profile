@@ -1,0 +1,1 @@
+import Skill from '../models/Skill.js';export async function listSkills(req,res){const data=await Skill.find().sort({createdAt:-1});res.json({data})}

@@ -1,0 +1,1 @@
+import Project from '../models/Project.js';export async function listProjects(req,res){const data=await Project.find().sort({createdAt:-1});res.json({data})}
